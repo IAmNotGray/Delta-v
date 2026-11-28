@@ -313,12 +313,12 @@
   - type: Appearance
     appearanceDataInit:
       enum.PdaVisuals.PdaType: !type:String
-        pda-mailcarrier
+        pda-courier
   - type: PdaBorderColor
     borderColor: "#e39751"
     accentVColor: "#050c4d"
   - type: Icon
-    state: pda-mailcarrier
+    state: pda-courier
   - type: CartridgeLoader # DeltaV - Courier Performance
     preinstalled:
     - CrewManifestCartridge
@@ -336,6 +336,15 @@
   components:
   - type: Pda
     id: MailCarrierIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String
+        pda-mailcarrier
+  - type: PdaBorderColor
+    borderColor: "#e39751"
+    accentVColor: "#050c4d"
+  - type: Icon
+    state: pda-mailcarrier
   - type: PdaBorderColor
     borderColor: "#e39751"
     accentVColor: "#050c4d"

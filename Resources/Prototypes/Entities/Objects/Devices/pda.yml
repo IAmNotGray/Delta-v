@@ -12,7 +12,7 @@
        pda
   - type: Sprite
     sprite: _DV/Objects/Devices/pda.rsi # DeltaV aPDA Resprite File Path
-    scale: 0.75, 0.75 # DeltaV aPDA Resprite PDA Size change, makes it smaller for the full detail.
+    scale: 1, 1
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: "pda"
@@ -22,7 +22,7 @@
       visible: false
     - state: "id_overlay"
       map: [ "enum.PdaVisualLayers.IdLight" ]
-      shader: "unshaded"
+    # shader: "unshaded"  DeltaV, ID is visible with our sprites and has no light indicator
       visible: false
   - type: Icon
     sprite: _DV/Objects/Devices/pda.rsi # DeltaV aPDA Resprite File Path
@@ -1360,7 +1360,7 @@
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
        !type:String
-       pda-medical
+       pda-psychologist # DeltaV
   - type: PdaBorderColor
     borderColor: "#d7d7d0"
     accentVColor: "#447987"
