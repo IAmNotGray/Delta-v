@@ -6,7 +6,8 @@ namespace Content.Shared.PDA
     public enum PdaVisuals
     {
         IdCardInserted,
-        PdaType
+		PenInserted, // DeltaV - Pen Slot Visual
+        PdaType 
     }
 
     [Serializable, NetSerializable]

@@ -32,6 +32,9 @@
         {
             "name": "light_overlay"
         },
+		{
+			"name": "pen_overlay"
+		},
         {
             "name": "pda"
         },

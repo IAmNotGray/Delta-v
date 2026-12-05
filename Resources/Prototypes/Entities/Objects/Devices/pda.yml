@@ -24,6 +24,11 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
     # shader: "unshaded"  DeltaV, ID is visible with our sprites and has no light indicator
       visible: false
+# Begin DeltaV Changes
+    - state: "pen_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
+      visible: false
+# End DeltaV Changes
   - type: Icon
     sprite: _DV/Objects/Devices/pda.rsi # DeltaV aPDA Resprite File Path
     state: pda
